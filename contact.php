@@ -308,5 +308,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
                     </form>
 
+                <footer class="text-center text-muted py-4"><p class="mb-0">Designed &amp; Developed by <strong>Muhammad Moiz</strong></p></footer>
+
                 </div>
 ```
