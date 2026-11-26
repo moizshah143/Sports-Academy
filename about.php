@@ -377,7 +377,8 @@ require_once "includes/db.php";
 
     </div>
 
-</footer>
+<p class="developer-credit" style="margin: 12px 0 0; text-align: center;">Designed &amp; Developed by <strong>Muhammad Moiz</strong></p>
+    </footer>
 
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

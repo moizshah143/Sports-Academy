@@ -695,7 +695,8 @@ $coaches_result = mysqli_query($conn, "SELECT * FROM coaches ORDER BY id DESC LI
 
     </div>
 
-</footer>
+<p class="developer-credit" style="margin: 12px 0 0; text-align: center;">Designed &amp; Developed by <strong>Muhammad Moiz</strong></p>
+    </footer>
 
 
 
