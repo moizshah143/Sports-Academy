@@ -1,25 +1,33 @@
 # Sports Academy Management System
 
-A PHP-based sports academy website and management project with public-facing pages and administrative workflows.
+A PHP-based sports academy website and management project combining public-facing information pages with administrative workflows for managing academy records.
 
-## Included areas
-- Home, about, sports and programs
-- Coaches and students management pages
-- Registration and login pages
-- Dashboard and CRUD pages for coaches, programs, students and contacts
-- SQL schema: `sports_academy.sql`
+## Project areas
 
-## Built with
-PHP, HTML, CSS, JavaScript and a MySQL-oriented SQL schema.
+- Public pages for academy information, sports, and programs.
+- Coach and student management.
+- Registration and login pages.
+- Dashboard and CRUD workflows for coaches, programs, students, and contacts.
+- SQL schema provided in `sports_academy.sql`.
+
+## Tech stack
+
+PHP · HTML5 · CSS3 · JavaScript · MySQL-oriented SQL
 
 ## Local setup
-1. Use a local PHP/MySQL environment.
-2. Create a database and import `sports_academy.sql`.
-3. Review `db.php` and configure local database credentials before running.
-4. Serve the project through your local PHP server.
 
-**Security note:** Do not publish real database credentials or production secrets in this repository. Review authentication and authorization before deploying publicly.
+1. Set up a local PHP and MySQL environment.
+2. Create a database for the project.
+3. Import `sports_academy.sql` into that database.
+4. Review `db.php` and configure local database credentials.
+5. Start the local PHP server and open the project through the local server URL.
 
----
+## Security notes
 
-Designed and developed by Muhammad Moiz.
+- Never commit real database passwords, API keys, or other secrets.
+- Use environment-specific credentials rather than sharing production secrets.
+- Review authentication, authorization, and input validation before deploying.
+
+## Credits
+
+Designed and developed by **Muhammad Moiz**.
